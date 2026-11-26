@@ -6,6 +6,6 @@
     "title": "Home",
     "category": "General",
     "keywords": [],
-    "content": "Home Nexus-Shell Starter Workspace Desktop-Class Web Application Shell Welcome to Nexus-Shell the standalone multi-tab application workbench powered by Nexus-UX . Drop HTML pages into site/_pages/ to automatically register routes sidebar navigation search indexing and multi-tab workspaces. Toggle Terminal HUD Toggle AI Chatbar Test Notification Open New Tab"
+    "content": "Home Nexus-Shell Starter Workspace Desktop-Class Mobile-First Application Shell Welcome to Nexus-Shell the universal multi-tab application workbench powered by Nexus-UX and controlled declaratively via shellConfig ."
   }
 ]
